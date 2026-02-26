@@ -5,7 +5,17 @@ function displayRecipes(recipes){
     recipes.forEach(recipe =>{
         const card =document.createElement("div");
         card.classList.add("card");
-        
+        let badgeColor="";
+        let badgeText =recipe.caloriesPerServing + "kcal";
+        if( recipe.caloriesPerServing< 400 ){
+          badgeColor ="green"
+          }
+        else if (recipe.caloriesPerServing <= 800){
+          badgeColor ="orange";
+          }
+        else { 
+          badgColor="red";
+        }
         card.innerHTML =`
           <img src="${recipe.image}" alt="${recipe.name}">
       <h3>${recipe.name}</h3>
