@@ -1,3 +1,75 @@
+.card {
+  border-radius: 24px;
+  padding: 18px;
+  margin-bottom: 16px;
+  margin-left: 16px;
+  margin-right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+.card.green {
+  background-color: #b7f397;
+}
+.card.yellow {
+  background-color: #f2f77b;
+}
+.card .card-text {
+  max-width: 60%;
+}
+.card h3 {
+  margin: 0 0 8px;
+}
+.card p {
+  margin: 0;
+}
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+}
 
+.calorie-container {
+  margin-top: 8px;
+}
+.calorie-container .calorie-bar {
+  width: 100%;
+  height: 8px;
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+.calorie-container .calorie-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+.calorie-container .calorie-text {
+  font-size: 12px;
+  color: #333;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #eee;
+  border-top: 6px solid #4CAF50;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 100px auto;
+  display: none;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+body {
+  margin: 0;
+  background: #f9f9f9;
+}
 
 /*# sourceMappingURL=main.css.map */
